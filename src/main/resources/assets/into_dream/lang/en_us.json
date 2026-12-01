@@ -1,0 +1,31 @@
+{
+  "itemGroup.into_dream": "Into Dream",
+  "item.into_dream.energy_bottle": "Energy Bottle",
+  "item.into_dream.energy_bottle.desc": "Drinking restores 10 energy",
+  "item.into_dream.dream_core": "Dream Core",
+  "item.into_dream.dream_rod": "Dream Rod",
+  "item.into_dream.memory_star": "Memory Star",
+  "item.into_dream.memory_star.empty": "No memories stored",
+  "item.into_dream.memory_star.stored": "Stores %s item(s) from your last dream",
+
+  "message.into_dream.energy_restored": "Dream Energy +%s",
+  "message.into_dream.dream_entered": "You entered a dream. Energy %s. Right-click a bed or respawn anchor, or hold sneak to wake",
+  "message.into_dream.dream_exited": "You woke from the dream",
+  "message.into_dream.dream_wake_hint": "In a dream your actions are undone on waking and you return to your spawn point. Right-click a bed / respawn anchor to wake",
+  "message.into_dream.no_dream_here": "There is no dream to enter here",
+  "message.into_dream.dream_void_respawn": "The dream shattered in the void... you return to your spawn point",
+  "message.into_dream.memory_star_empty": "This Memory Star holds no memories yet",
+  "message.into_dream.memory_star_released": "The Memory Star releases what you brought back from the dream",
+
+  "gui.into_dream.ask": "Enter a dream?",
+  "gui.into_dream.yes": "Dream",
+  "gui.into_dream.no": "No",
+  "gui.into_dream.energy": "Dream Energy: %s",
+  "gui.into_dream.hint": "Dreaming costs no energy. While dreaming you may act freely (build, mine, fight); broken/placed blocks, tool durability and mobs you kill are reverted when you wake and return to your spawn point",
+
+  "death.into_dream.title": "You died in a dream...",
+  "death.into_dream.desc": "Death costs %s Dream Energy",
+  "death.into_dream.in_place": "Respawn here, still dreaming",
+  "death.into_dream.exit": "Leave the dream and respawn at your spawn point",
+  "death.into_dream.respawning": "Returning to the waking world..."
+}

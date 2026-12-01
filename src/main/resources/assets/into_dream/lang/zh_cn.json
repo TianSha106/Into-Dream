@@ -1,0 +1,31 @@
+{
+  "itemGroup.into_dream": "Into Dream",
+  "item.into_dream.energy_bottle": "能量瓶",
+  "item.into_dream.energy_bottle.desc": "饮用后可恢复10点能量",
+  "item.into_dream.dream_core": "入梦核心",
+  "item.into_dream.dream_rod": "入梦杖",
+  "item.into_dream.memory_star": "记忆之星",
+  "item.into_dream.memory_star.empty": "尚未记录任何记忆",
+  "item.into_dream.memory_star.stored": "保存了上次入梦获得的 %s 件物品",
+
+  "message.into_dream.energy_restored": "梦能量 +%s",
+  "message.into_dream.dream_entered": "已入梦，当前能量 %s。右键床/重生锚或长按潜行可醒来",
+  "message.into_dream.dream_exited": "你已从梦中醒来",
+  "message.into_dream.dream_wake_hint": "入梦期间行动会在醒来时还原，并回到你的重生点。右键床/重生锚可醒来退出",
+  "message.into_dream.no_dream_here": "此处无法入梦",
+  "message.into_dream.dream_void_respawn": "梦境在虚空中破碎……你回到了重生点",
+  "message.into_dream.memory_star_empty": "这颗记忆之星还没有记录任何东西",
+  "message.into_dream.memory_star_released": "记忆之星释放出你从梦中带回的物品",
+
+  "gui.into_dream.ask": "是否入梦",
+  "gui.into_dream.yes": "入梦",
+  "gui.into_dream.no": "否",
+  "gui.into_dream.energy": "能量值：%s",
+  "gui.into_dream.hint": "入梦不消耗能量。入梦期间可自由行动（破坏/放置方块、战斗），醒来时放置与破坏的方块、工具耐久与击杀的生物都会还原，并回到重生点",
+
+  "death.into_dream.title": "你在梦中死去……",
+  "death.into_dream.desc": "死亡将扣除 %s 点梦能量",
+  "death.into_dream.in_place": "原位入梦重生",
+  "death.into_dream.exit": "退出梦境，回到重生点重生",
+  "death.into_dream.respawning": "正在回到现实世界……"
+}
